@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fdf6f0;
+}
+
+h1 {
+  text-align: center;
+  padding: 10px;
+}
+
+#map {
+  height: 90vh;
+}
+
+/* ===== Bottom Sheet ===== */
+.bottom-sheet {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 45%;
+  background: #fff9f4;
+  border-radius: 16px 16px 0 0;
+  box-shadow: 0 -4px 20px rgba(0,0,0,.25);
+  transform: translateY(100%);
+  transition: transform .3s ease;
+  z-index: 1000;
+}
+
+.bottom-sheet.visible {
+  transform: translateY(0);
+}
+
+.bottom-sheet.hidden {
+  transform: translateY(100%);
+}
+
+.sheet-handle {
+  width: 40px;
+  height: 5px;
+  background: #ccc;
+  border-radius: 4px;
+  margin: 10px auto;
+}
+
+.sheet-content {
+  padding: 16px;
+  overflow-y: auto;
+  max-height: 100%;
+}
+
+#avg-rating {
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.tag-pill {
+  display: inline-block;
+  padding: 4px 8px;
+  margin: 4px 4px 0 0;
+  border-radius: 12px;
+  background: #ffe4d6;
+  font-size: .85rem;
+}
+
+.beer {
+  font-size: 2rem;
+  opacity: .3;
+  cursor: pointer;
+}
+
+.beer.active {
+  opacity: 1;
+  transform: scale(1.2);
+}
+
+textarea {
+  width: 100%;
+  margin-top: 6px;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+button {
+  margin-top: 8px;
+  padding: 10px;
+  width: 100%;
+  border-radius: 8px;
+  border: none;
+  background: #ffb780;
+  cursor: pointer;
+}
+
+/* Standort Button */
+.locate-btn {
+  background: #ffe4d6;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-size: 20px;
+  border: none;
+}

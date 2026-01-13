@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Corner App</title>
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <h1>🗺️ Corner App</h1>
+
+  <div id="map"></div>
+
+  <!-- Bottom Sheet -->
+  <div id="bottomSheet" class="bottom-sheet hidden">
+    <div class="sheet-handle"></div>
+    <div class="sheet-content">
+      <h2 id="sheetTitle"></h2>
+      <div id="avg-rating"></div>
+      <div id="sheetTags"></div>
+
+      <div id="ratingsList"></div>
+
+      <div id="beer-rating"></div>
+      <textarea id="beer-comment" placeholder="Optionaler Kommentar"></textarea>
+      <button id="beer-submit">Bewertung absenden</button>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- Supabase -->
+  <script type="module">
+    import { createClient } from 'https://cdn.skypack.dev/@supabase/supabase-js';
+    window.supabase = createClient(
+      "https://bngldjyuyjzhlavxslwq.supabase.co",
+      "DEIN_ANON_KEY"
+    );
+  </script>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
